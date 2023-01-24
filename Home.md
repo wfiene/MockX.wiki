@@ -1,3 +1,5 @@
 Welcome to the MockX wiki!
 
-[User Stories](https://github.com/wfiene/MockX/wiki/User-Stories)
+Helpful Links
+- [User Stories](https://github.com/wfiene/MockX/wiki/User-Stories)
+- [Wireframes](https://github.com/wfiene/MockX/wiki/Wireframes)
