@@ -26,11 +26,12 @@ Route "/login"
 # Items
 As a logged in user, I would like to be able to add an item for sale with all of its details and an image.
 
-Route "/items/new"
+Routes "/items" "/items/:id" "/items/:id/delete"
 - An item should have a name, category, color, image and price
-- When an item is clicked on ("/items/:itemId") it should display all of its details plus reviews/comments
+- When an item is clicked on ("/items/:id") it should display all of its details plus reviews/comments
 - When an item is deleted all of the reviews/comments should be deleted along with it
 - An item should be able to be edited in all of its categories
+- An item should be able to be deleted.
 
 ![item](https://user-images.githubusercontent.com/104230573/214373974-b6cdaf79-af98-4252-bcd7-b39ce13fe313.png)
 
@@ -38,8 +39,9 @@ Route "/items/new"
 # Reviews
 As a logged in user I would like to be able to add reviews to items so long as I am not the one who listed the item
 
-Route "/items/:itemId/reviews"
-- A review should have a star rating, comment, and the name of the user who created the review
+Route "/items/:id/reviews"
+- A created review should have a star rating, comment, and the name of the user who created the review
+- A user should be able to leave a rating on a review without leaving a comment
 - A review should be able to be edited and deleted by the user who created the review
 
 ![reviews](https://user-images.githubusercontent.com/104230573/214375145-75d775cb-51d7-40c9-a60a-2b65ac727470.png)
