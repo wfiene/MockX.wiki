@@ -1,3 +1,4 @@
 # Schema
 
-![MockX-Schema](https://user-images.githubusercontent.com/104230573/214386396-9dee913d-146d-4e90-8705-d0dfb62a9766.png)
+![mockx-dbdiag](https://user-images.githubusercontent.com/104230573/214459893-0f3a03f3-db38-43cc-8005-f0b95945261a.png)
+
