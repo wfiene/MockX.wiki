@@ -2,7 +2,7 @@
 As a visitor to MockX it would be beneficial to have a button tied to the login form that would allow me to sign in as a demo user to browse the site without having to create a new account.
 
 # Sign Up:
-As am unregistered user I would like to be able to create a new account for the website via a sign up form.
+As an unregistered user I would like to be able to create a new account for the website via a sign up form.
 
 Route "/signup"
 - The sign up form should ask me for my first and last name along with my email and password
